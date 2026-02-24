@@ -1,53 +1,54 @@
 {
   "hotel": {
-    "name": "Hotel Musterhaus",
-    "id": "A0000",
-    "url": "https://www.example.com",
-    "favicon": "https://www.example.com/favicon.ico",
-    "phone": "+39 0474 000000",
-    "email": "info@example.com",
-    "bookingUrl": "https://www.example.com/buchen"
+    "name": "The Lodge Sporthotel",
+    "id": "A1024",
+    "url": "https://www.golfandcountry.it/hotel/",
+    "favicon": "https://www.golfandcountry.it/wp-content/uploads/2019/06/cropped-Logo-GC-logo-32x32.jpg",
+    "logo": "https://www.golfandcountry.it/wp-content/uploads/2019/06/The_Lodge_Logo-1.png",
+    "phone": "",
+    "email": "",
+    "bookingUrl": "https://www.golfandcountry.it/hotel/"
   },
   "theme": {
     "colors": {
-      "primary": "#2c5f2d",
-      "secondary": "#97bc62",
-      "accent": "#d4a843",
-      "text": "#1a1a1a",
-      "textLight": "#6b7280",
-      "background": "#fafaf8",
-      "backgroundAlt": "#f0ebe3",
+      "primary": "#0274be",
+      "secondary": "#3a3a3a",
+      "accent": "#4169e1",
+      "text": "#222",
+      "textLight": "#757575",
+      "background": "#f1f1f1",
+      "backgroundAlt": "#eaeaea",
       "white": "#ffffff"
     },
     "fonts": {
-      "heading": "Cormorant Garamond",
-      "body": "Lato"
+      "heading": "Montserrat",
+      "body": "Open Sans"
     }
   },
   "hero": {
-    "text": "Willkommen im Paradies",
-    "description": "Erleben Sie unvergessliche Momente inmitten der Südtiroler Bergwelt. Ihr Rückzugsort für Körper und Seele.",
-    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600&q=80",
+    "text": "Sporthotel zwischen Weinbergen und Dolomiten",
+    "description": "Moderne Hotelanlage mit Golf, Wellness und alpinem Panorama. Genießen Sie Südtiroler Gastlichkeit zwischen Apfellandschaften und Weinbergen.",
+    "image": "https://www.golfandcountry.it/wp-content/uploads/2019/08/a1-001-768x480.jpg",
     "ctaText": "Jetzt anfragen",
-    "ctaUrl": "https://www.example.com/buchen"
+    "ctaUrl": "https://www.golfandcountry.it/hotel/"
   },
   "sections": {
     "about": {
       "enabled": true,
       "title": "Über uns",
-      "text": "Seit Generationen heißen wir Gäste aus aller Welt willkommen. Unser Haus verbindet alpinen Charme mit modernem Komfort.",
-      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80"
+      "text": "Das Lodge Sporthotel liegt malerisch in Eppan an der Weinstraße und bietet eine perfekte Kombination aus Sport, Wellness und kulinarischen Genüssen. Mit zwei Golfplätzen, modernem Spa-Bereich und mediterraner Küche erleben Sie unvergessliche Momente in Südtirol.",
+      "image": "https://www.golfandcountry.it/wp-content/uploads/2022/05/OutdoorPool_GC_2-768x480.jpg"
     },
     "gallery": {
       "enabled": true,
       "title": "Impressionen",
       "images": [
-        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80",
-        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600&q=80",
-        "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=600&q=80",
-        "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=600&q=80",
-        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80",
-        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=80"
+        "https://www.golfandcountry.it/wp-content/uploads/2022/05/OutdoorPool_GC_2-768x480.jpg",
+        "https://www.golfandcountry.it/wp-content/uploads/2019/08/c-768x480.jpg",
+        "https://www.golfandcountry.it/wp-content/uploads/2019/08/b-768x479.jpg",
+        "https://www.golfandcountry.it/wp-content/uploads/2019/08/IMG_8771-768x480.jpg",
+        "https://www.golfandcountry.it/wp-content/uploads/2019/08/c22-768x480.jpg",
+        "https://www.golfandcountry.it/wp-content/uploads/2019/08/f-768x480.jpg"
       ]
     },
     "cta": {
@@ -55,10 +56,10 @@
       "title": "Bereit für Ihren Traumurlaub?",
       "text": "Sichern Sie sich jetzt Ihren Wunschtermin.",
       "buttonText": "Verfügbarkeit prüfen",
-      "buttonUrl": "https://www.example.com/buchen"
+      "buttonUrl": "https://www.golfandcountry.it/hotel/"
     }
   },
   "footer": {
-    "text": "© 2026 Hotel Musterhaus. Alle Rechte vorbehalten."
+    "text": "© 2026 The Lodge Sporthotel. Alle Rechte vorbehalten."
   }
 }
